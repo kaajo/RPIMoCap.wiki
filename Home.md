@@ -1,2 +1,3 @@
 # Architecture
 
+[[images/DeployDiagram.png]]
