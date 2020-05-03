@@ -4,8 +4,8 @@ The basic idea is shown below on the deploy diagram:
 
 Instead of Raspberry PI, it is possible to use other SBC but it needs to satisfy these requirements:
 * Known intrinsic camera parameters
-* 840 nm narrow band-pass filter on a camera
-* 840 nm LED ring
+* 850 nm narrow band-pass filter on a camera
+* 850 nm LED ring
 * Low distortion camera lens
 
 Communication:
