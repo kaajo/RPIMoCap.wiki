@@ -4,7 +4,7 @@ The basic idea is shown below on the deploy diagram:
 
 Instead of Raspberry PI, it is possible to use other SBC but it needs to satisfy these requirements:
 * Known intrinsic camera parameters
-* 840 nm narrow band pass filter on camera
+* 840 nm narrow band-pass filter on a camera
 * 840 nm LED ring
 * Low distortion camera lens
 
@@ -14,10 +14,10 @@ Communication:
 * All cameras and Mosquitto broker are discovered through [avahi](https://www.avahi.org/) zeroconf protocol so no manual configuration is needed
 
 ## Simulation
-It is possible to simulate motion capture scene with RPIMoCapSimClient. It is usefull mainly during algorithm development.
+It is possible to simulate the motion capture scene with RPIMoCapSimClient. It is useful mainly during algorithm development.
 [[images/RPIMoCapSimClient_base.png]]
 Main features:
-* Create or remove virtual camera
-* Change properties of virtual cameras (FPS, Position and Rotation)
+* Create or remove the virtual camera
+* Change properties of virtual cameras (FPS, Position, and Rotation)
 * Control of calibration wand position and rotation
 * View of simulation scene for reference
